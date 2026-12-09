@@ -7,7 +7,7 @@ Profissional de TI com foco em desenvolvimento de software. Atuo na criação de
 
 ## Produtos e sistemas
 
-- **VitSync** — aplicativo mobile de acompanhamento de saúde, com registros de aferições, medicamentos, sintomas, exames e tendências. Projeto preparado para publicação nas lojas.
+- **VitSync** — aplicativo mobile de acompanhamento de saúde, com registros de aferições, medicamentos, sintomas, exames e tendências. 
 - **Antese** — projeto de CI/CD para build e testes, geração de imagem de container a partir da branch principal e publicação em VPS.
 - **Comanda AI** — sistema para cardápio digital, mesas, comandas e pedidos. API NestJS, aplicação web Next.js e contratos compartilhados. Em desenvolvimento; repositório privado.
 - **Orquestra** — sistema multi-tenant para gestão de demandas, projetos e equipes, com controle de acesso, indicadores e fluxos de trabalho. Em desenvolvimento; repositório privado.
